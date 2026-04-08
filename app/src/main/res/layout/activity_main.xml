@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/soccer_photo"
+    android:background="@drawable/soccer_photo1"
     tools:context=".MainActivity">
 
     <TextView
@@ -24,10 +24,10 @@
         android:layout_height="wrap_content"
         android:text="Top Soccer Teams"
         android:textAppearance="@style/TextAppearance.AppCompat.Large"
-        android:textColor="#0F0B0B"
+        android:textColor="#F8F4F4"
         android:textSize="34sp"
         android:textStyle="bold|italic"
-        tools:layout_editor_absoluteX="65dp"
-        tools:layout_editor_absoluteY="59dp" />
+        tools:layout_editor_absoluteX="68dp"
+        tools:layout_editor_absoluteY="16dp" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
